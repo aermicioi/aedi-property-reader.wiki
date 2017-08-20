@@ -8,4 +8,4 @@ from environment, command line or any other configuration file.
 
 To learn how to use library follow these tutorials:
 
-1. 
+1. [Getting started](https://github.com/aermicioi/aedi-property-reader/wiki/Get-started!)
